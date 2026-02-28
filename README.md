@@ -2,6 +2,19 @@
 Enterprise-Grade Market Analytics & Decision Intelligence System
 
 Developed by Nader Al Shawki
+## 📊 Dashboard Preview
+
+### Executive Overview
+![Dashboard 1](https://raw.githubusercontent.com/Naderalshawki/AI-Financial-Market-Intelligence/main/images/dashboard1.png)
+
+### Market Performance Analysis
+![Dashboard 2](https://raw.githubusercontent.com/Naderalshawki/AI-Financial-Market-Intelligence/main/images/dashboard2.png)
+
+### KPI & Variance Intelligence
+![Dashboard 3](https://raw.githubusercontent.com/Naderalshawki/AI-Financial-Market-Intelligence/main/images/dashboard3.png)
+
+### Financial Trend Analytics
+![Dashboard 4](https://raw.githubusercontent.com/Naderalshawki/AI-Financial-Market-Intelligence/main/images/dashboard4.png)
 
 🧠 Executive Summary
 
